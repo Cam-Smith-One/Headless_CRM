@@ -12,11 +12,12 @@
     "@base-ui/react": "^1.5.0",
     "@headless-crm/api": "*",
     "@headless-crm/auth-web": "^0.1.0",
+    "better-auth": "^1.7.30",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "hono": "^4.12.25",
     "lucide-react": "^1.18.0",
-    "next": "16.2.9",
+    "next": "16.5.3",
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "shadcn": "^4.11.0",
@@ -29,7 +30,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9.39.0",
-    "eslint-config-next": "16.2.9",
+    "eslint-config-next": "16.5.3",
     "tailwindcss": "^4",
     "typescript": "^6"
   }
