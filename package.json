@@ -25,6 +25,9 @@
     "turbo": "^2.9.18",
     "typescript": "^6.0.3"
   },
+  "overrides": {
+    "vite": "8.4.4"
+  },
   "optionalDependencies": {
     "@tailwindcss/oxide-linux-x64-gnu": "4.3.1",
     "@tailwindcss/oxide-linux-x64-musl": "4.3.1"
